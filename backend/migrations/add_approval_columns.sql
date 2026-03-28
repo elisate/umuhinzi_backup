@@ -1,0 +1,3 @@
+ALTER TABLE users
+ADD COLUMN approved_by VARCHAR(255),
+ADD COLUMN approved_at TIMESTAMP;
